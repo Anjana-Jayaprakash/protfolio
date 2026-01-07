@@ -35,7 +35,7 @@ export default function About() {
           >
             <div className="relative w-72 h-72 md:w-80 md:h-96 rounded-3xl overflow-hidden shadow-xl">
               <Image
-                src="/images/about.jpg"
+                src="/images/about.png"
                 alt="About Anjana"
                 fill
                 className="object-cover"
